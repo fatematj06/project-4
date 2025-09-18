@@ -1,0 +1,48 @@
+.header{
+background-color: orangered;
+height: 100px;
+
+}
+
+.container{
+	overflow: hidden;
+}
+.blog{
+	float: left;
+	background-color: blue;
+	width: 70%;
+	height: 150px;
+}
+.contact{
+	float:right ;
+width: 30%;
+height: 150px;
+background-color: green;
+
+}
+
+.head{
+	overflow: hidden;
+}
+.h1{
+	float: left;
+	width: 33.33%;
+	height: 150px;
+	background-color: yellow;
+}
+.h2{
+	float: left;
+	width: 33.33%;
+	height: 150px;
+	background-color: peru;
+}
+.h3{
+	float: left;
+	width: 33.33%;
+	height: 150px;
+	background-color: palegreen;
+}
+.footer{
+	height: 100px;
+	background-color: black;
+}
